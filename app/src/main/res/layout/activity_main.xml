@@ -1,0 +1,28 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+        <TextView android:id="@+id/greeting" android:text="Hello" android:textSize="26sp"
+            android:textStyle="bold" android:textColor="@color/text_primary"
+            android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <TextView android:id="@+id/cycleInsight" android:text="Log your first period"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:padding="16dp" android:layout_marginTop="16dp" android:background="#FCE4EC"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/addPeriodButton"
+            android:text="Log period or symptoms" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="16dp"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/pregnancyButton"
+            android:text="Pregnancy tracking" android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/screeningButton"
+            android:text="Health screening" android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+        <TextView android:text="Recent records" android:textStyle="bold" android:textSize="18sp"
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp"/>
+        <TextView android:id="@+id/recentRecords" android:text="No records yet"
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/logoutButton"
+            android:text="Sign out" style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp"/>
+    </LinearLayout>
+</ScrollView>

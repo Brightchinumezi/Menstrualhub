@@ -1,0 +1,11 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="20dp">
+    <TextView android:text="Menstrual health screening" android:textSize="24sp" android:textStyle="bold"
+        android:textColor="@color/primary" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <TextView android:id="@+id/findings" android:text="Checking records..."
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:padding="16dp" android:layout_marginTop="16dp" android:background="#FCE4EC"/>
+    <TextView android:text="Seek urgent medical care for heavy bleeding that soaks a pad or tampon every hour for 2 hours, fainting, severe sudden pain, or a positive pregnancy test with severe pain."
+        android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp"/>
+</LinearLayout>
